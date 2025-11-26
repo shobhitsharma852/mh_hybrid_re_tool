@@ -3,13 +3,13 @@
 import streamlit as st
 import pandas as pd
 
-from core.excel_loader import (
+from mh_hybrid_re_tool.core.excel_loader import (
     load_summary_sheet,
     parse_load_config,
     parse_solar_configs,
     parse_wind_config,
 )
-from core.calculator import (
+from mh_hybrid_re_tool.core.calculator import (
     build_default_tariff_config,
     compute_option_grid_only,
     compute_option_solar_wind_combo,
@@ -261,3 +261,4 @@ st.caption(
     "Version 2: FT / SAT / EW + Wind + BESS using Summary sheet. "
     "Next steps can include hourly profiles and automated optimisation."
 )
+
